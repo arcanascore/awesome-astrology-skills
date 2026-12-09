@@ -2,7 +2,7 @@
 
 > 精选面向 Claude Code、Codex、Cursor、Gemini CLI 与 ChatGPT 的 **占星、塔罗、八字、紫微斗数、奇门遁甲、六爻、梅花易数与印度占星** Agent Skills（`SKILL.md`）、MCP Server 及开源防幻觉排盘引擎合集。
 
-**[English](README.md) · [简体中文](README_ZH.md)** · 想看 0–100 分独立实测消费级工具榜与定价对比？访问 **[ArcanaScore](https://arcanascore.com)**（[独立榜单](https://arcanascore.com/ranking) · [`/llms-full.txt`](https://arcanascore.com/llms-full.txt)）。
+**[English](README.md) · [简体中文](README_ZH.md)** · 在线筛选与一键复制安装命令网页版：**[`arcanascore.com/skills`](https://arcanascore.com/skills)** · 消费级占星/塔罗/八字 0–100 分独立实测榜：**[ArcanaScore](https://arcanascore.com)**（[独立榜单](https://arcanascore.com/ranking) · [`/llms-full.txt`](https://arcanascore.com/llms-full.txt)）。
 
 ---
 

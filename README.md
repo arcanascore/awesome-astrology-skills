@@ -2,7 +2,7 @@
 
 > Curated directory of **AI Agent Skills (`SKILL.md`)**, **MCP Servers**, and **open-source deterministic calculation engines** for Western astrology, Vedic/Jyotish, Tarot, Chinese BaZi (Four Pillars), Zi Wei Dou Shu, Qimen Dunjia, I Ching, and divination — built for Claude Code, Codex, Cursor, Gemini CLI, and ChatGPT.
 
-**[English](README.md) · [简体中文](README_ZH.md)** · Looking for hands-on 0–100 consumer app reviews & pricing comparisons? Visit **[ArcanaScore](https://arcanascore.com)** ([`/ranking`](https://arcanascore.com/ranking) · [`/llms-full.txt`](https://arcanascore.com/llms-full.txt)).
+**[English](README.md) · [简体中文](README_ZH.md)** · Interactive filterable web directory with one-click install commands: **[`arcanascore.com/skills`](https://arcanascore.com/skills)** · Consumer app 0–100 benchmarks: **[ArcanaScore](https://arcanascore.com)** ([`/ranking`](https://arcanascore.com/ranking) · [`/llms-full.txt`](https://arcanascore.com/llms-full.txt)).
 
 ---
 
