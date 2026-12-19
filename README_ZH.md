@@ -49,6 +49,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | 规则模板 | 六爻、大六壬、奇门遁甲 | 覆盖三式与六爻传统术数 |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *（维护者自研，透明披露）* | Agent Skill | 有（TypeScript 排盘与农历脚本） | 八字、称骨、老黄历 | 中英双语八字与传统历法 Agent Skill |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *（维护者自研，透明披露）* | 托管 MCP | 有（三元奇门排盘引擎） | 奇门遁甲 | 免费 Streamable HTTP 奇门排盘 MCP Server，免 API Key |
+| [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Skill + MCP + DSH 插件 + CLI | 有（严格 TypeScript + `iztro` +《全书》校订亮度与 64 卦矩阵） | 紫微斗数（本命 × 大限 × 流年三层叠宫）、《天纪》阳宅 64 卦 | MIT 开源；正月初一换年、早晚子分离、1986–1991 中国夏令时预警、零依赖 STDIO MCP 与原生 DeepSeek Harness 插件 |
 
 ---
 
