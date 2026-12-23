@@ -87,6 +87,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | Structured rules | Liuyao, Da Liu Ren, Qimen Dunjia | Covers classical Chinese tactical divination branches |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *(maintained by list author)* | Agent Skill | Yes (TypeScript BaZi & lunar scripts) | BaZi, bone-weight fortune, Chinese almanac | English/Chinese skill with deterministic chart helpers |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *(maintained by list author)* | Hosted MCP | Yes (San Yuan Qimen engine) | Qimen Dunjia | Free streamable HTTP MCP server for Qimen plates, no API key required |
+| [Yarrow Eastern Metaphysics](https://www.yarrow.life/mcp) | Hosted MCP | Yes (deterministic TS engines) | I Ching / Liu Yao, BaZi (130+ cities True Solar Time), Qi Men, Meihua, Feng Shui | Streamable HTTP MCP v2.3 (`https://www.yarrow.life/api/mcp`): 11 free zero-auth tools + 6 native `prompts/list` workflows; 2 optional OAuth 2.1 tools use paid credits/Pro |
 
 ---
 
@@ -99,6 +100,7 @@ Building your own Skill or MCP Server? Pair your prompts with these battle-teste
 - [g-battaglia/kerykeion](https://github.com/g-battaglia/kerykeion) (Python) — Data-driven Western astrology library generating SVG natal/synastry/transit charts and structured JSON.
 - [VedAstro/VedAstro](https://github.com/VedAstro/VedAstro) (C#) — Open-source Vedic/Jyotish computation engine and API platform.
 - [Tarotoo-com/tarotoo-tarot-dataset](https://github.com/Tarotoo-com/tarotoo-tarot-dataset) (JSON / Python) — Complete 78-card Rider-Waite-Smith tarot meanings dataset.
+- [chancelu/iching-changing-lines](https://github.com/chancelu/iching-changing-lines) (TypeScript) — Zero-dependency MIT deterministic I Ching & Liu Yao changing-lines (6/7/8/9) engine, 64 King Wen hexagrams, and CLI.
 
 ---
 

@@ -49,6 +49,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | 规则模板 | 六爻、大六壬、奇门遁甲 | 覆盖三式与六爻传统术数 |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *（维护者自研，透明披露）* | Agent Skill | 有（TypeScript 排盘与农历脚本） | 八字、称骨、老黄历 | 中英双语八字与传统历法 Agent Skill |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *（维护者自研，透明披露）* | 托管 MCP | 有（三元奇门排盘引擎） | 奇门遁甲 | 免费 Streamable HTTP 奇门排盘 MCP Server，免 API Key |
+| [Yarrow Eastern Metaphysics](https://www.yarrow.life/zh/mcp) | 托管 MCP | 有（确定性 TS 排盘引擎） | 六爻/易经、八字（130+ 城市真太阳时）、奇门、梅花、风水 | Streamable HTTP MCP v2.3（`https://www.yarrow.life/api/mcp`）：11 个免鉴权免费工具 + 6 个原生 `prompts/list` 工作流；2 个可选 OAuth 2.1 工具按积分/会员计费 |
 
 ---
 
