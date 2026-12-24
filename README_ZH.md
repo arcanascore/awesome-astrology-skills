@@ -59,6 +59,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | 有（Swiss Ephemeris） | 印度占星（Kundali / Dasha / Panchang / Guna Milan） | 零 API Key，支持生成印地语/英语 PDF 实证报告 |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | 有（TypeScript 真实星历） | 本命盘、行运、合盘、日月食、逆行 | MIT 开源、免 Key、防大模型编造度数 |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | 有（本地高精度星历） | 本命盘、行运、合盘、月相 | 本地优先 TypeScript MCP，免注册 |
+| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + 托管 MCP | 有（VSOP87 和 Meeus） | 西洋本命盘与月相 | 出生时间不详时不显示宫位。[免费工具有调用频率限制，书面解读另收费](https://chartingstars.com/connector) |
 | [Veda-Lumina/mcp-server](https://github.com/Veda-Lumina/mcp-server) | MCP Server | 有（恒星黄道计算） | 印度占星（Vimshottari Dasha / Panchanga） | 专注印占恒星黄道体系的 TypeScript MCP |
 | [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills) | Agent Skill | 结构化模板 | 十二星座运势 | Claude Code 日/周/月运势生成技能 |
 | [nutdnuy/astrology-skills](https://github.com/nutdnuy/astrology-skills) | Agent Skill | 模块化流程 | 西洋占星 | 轻量占星 Agent Skill 集合 |
