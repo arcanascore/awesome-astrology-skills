@@ -87,6 +87,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | Structured rules | Liuyao, Da Liu Ren, Qimen Dunjia | Covers classical Chinese tactical divination branches |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *(maintained by list author)* | Agent Skill | Yes (TypeScript BaZi & lunar scripts) | BaZi, bone-weight fortune, Chinese almanac | English/Chinese skill with deterministic chart helpers |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *(maintained by list author)* | Hosted MCP | Yes (San Yuan Qimen engine) | Qimen Dunjia | Free streamable HTTP MCP server for Qimen plates, no API key required |
+| [mazycc/smartbazi-mcp](https://github.com/mazycc/smartbazi-mcp) | MCP Server | Yes (TypeScript True Solar Time + IANA DST) | BaZi (Four Pillars of Destiny) | MIT-licensed deterministic local MCP for Four Pillars, Ten Gods, Da Yun, and compatibility; no API key required (companion web app offers free chart preview + optional paid readings) |
 
 ---
 
