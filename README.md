@@ -73,6 +73,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [gokimedia/tarot-mcp-server](https://github.com/gokimedia/tarot-mcp-server) | MCP Server | Yes (TypeScript 78-card deck) | 78-card Tarot spreads | Exposes meanings and spreads to Claude, Cursor, and Windsurf |
 | [gokimedia/claude-skill-tarot](https://github.com/gokimedia/claude-skill-tarot) | Agent Skill | Yes (JS deck logic) | 78-card Tarot, yes/no spreads | Ready-to-use Claude tarot reading skill |
 | [sidtheone/tarot-skills](https://github.com/sidtheone/tarot-skills) | Agent Skill | Prompt archetypes | Major Arcana reflective prompts | Turns Major Arcana cards into reusable thinking commands |
+| [ricco020/play3rs-mcp](https://github.com/ricco020/play3rs-mcp) *(submitted by maintainer)* | Hosted MCP (source public) | Yes (fixed tropical date ranges for the sun sign, random 78-card draw without replacement) | Western sun sign + compatibility, 78-card Rider-Waite-Smith Tarot, birth/soul card | Free streamable HTTP endpoint `https://mcp.coldwa.st/mcp`, no API key. Tools `zodiac_sign` (element, modality, ruler, cusp warning; same logic as this [web sign calculator](https://z-ax.com/psychicchat/zodiac-sign-calculator/)), `tarot_draw`, `tarot_card_meaning`, `tarot_birth_card`. The same server also hosts non-divination utility tools, and results include a link to the maintainer's Android app |
 
 ---
 
