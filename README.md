@@ -59,6 +59,8 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | Yes (real TypeScript ephemeris) | Western natal, transits, synastry, eclipses, retrogrades | MIT-licensed, zero API keys, anti-hallucination design |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | Yes (local precision ephemeris) | Western natal, transits, synastry, moon phases | Local-first TypeScript MCP with no account required |
 | [Veda-Lumina/mcp-server](https://github.com/Veda-Lumina/mcp-server) | MCP Server | Yes (sidereal calculation) | Vedic / Jyotish (Vimshottari Dasha, Panchanga, Jaimini Karakas) | Dedicated sidereal MCP server in TypeScript |
+| [lunonis/lunonis-mcp](https://github.com/lunonis/lunonis-mcp) | Hosted MCP | Yes (ephemeris, tropical, Placidus) | Western natal, synastry, birth-place search | Free Streamable HTTP server, no API key; leaves out the rising sign and houses when the birth time is unknown. Server source not public |
+| [lunonis/synastia-mcp](https://github.com/lunonis/synastia-mcp) | Hosted MCP | Yes (aspects between two calculated charts) | Western synastry | Free Streamable HTTP server, no API key; compatibility score with four dimensions from two birth dates. Server source not public |
 | [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills) | Agent Skill | Prompt & structured templates | Western 12 zodiac signs | Claude Code skill for daily, weekly, and monthly horoscope flows |
 | [nutdnuy/astrology-skills](https://github.com/nutdnuy/astrology-skills) | Agent Skill | Structured workflows | Western astrology | Lightweight modular astrology agent skills |
 
