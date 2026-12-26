@@ -87,6 +87,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | Structured rules | Liuyao, Da Liu Ren, Qimen Dunjia | Covers classical Chinese tactical divination branches |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *(maintained by list author)* | Agent Skill | Yes (TypeScript BaZi & lunar scripts) | BaZi, bone-weight fortune, Chinese almanac | English/Chinese skill with deterministic chart helpers |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *(maintained by list author)* | Hosted MCP | Yes (San Yuan Qimen engine) | Qimen Dunjia | Free streamable HTTP MCP server for Qimen plates, no API key required |
+| [naive-one/true-solar-time-bazi-audit](https://github.com/naive-one/true-solar-time-bazi-audit) | Stdio MCP & CLI | Yes (Spencer 1971 EoT + IANA historical DST) | BaZi, Zi Wei Dou Shu | Zero-dependency MIT Node.js server auditing longitude, China 1986–1991 DST, and Shichen hour-branch flips |
 
 ---
 
