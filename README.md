@@ -58,7 +58,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | Yes (Swiss Ephemeris) | Vedic / Jyotish (Kundali, Dasha, Panchang, Gochar, Guna Milan) | Factual Hindi/English PDF reports with zero API keys |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | Yes (real TypeScript ephemeris) | Western natal, transits, synastry, eclipses, retrogrades | MIT-licensed, zero API keys, anti-hallucination design |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | Yes (local precision ephemeris) | Western natal, transits, synastry, moon phases | Local-first TypeScript MCP with no account required |
-| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + hosted MCP | Yes (VSOP87 and Meeus) | Western natal charts and Moon phases | Omits houses when birth time is unknown. [Free, rate-limited tools and optional paid readings](https://chartingstars.com/connector) |
+| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + Hosted MCP | Provider-reported (VSOP87 and Meeus) | Western natal charts and Moon phases | Omits houses when birth time is unknown; free rate-limited hosted tools with optional paid readings and horoscope subscription (provider-reported) |
 | [Veda-Lumina/mcp-server](https://github.com/Veda-Lumina/mcp-server) | MCP Server | Yes (sidereal calculation) | Vedic / Jyotish (Vimshottari Dasha, Panchanga, Jaimini Karakas) | Dedicated sidereal MCP server in TypeScript |
 | [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills) | Agent Skill | Prompt & structured templates | Western 12 zodiac signs | Claude Code skill for daily, weekly, and monthly horoscope flows |
 | [nutdnuy/astrology-skills](https://github.com/nutdnuy/astrology-skills) | Agent Skill | Structured workflows | Western astrology | Lightweight modular astrology agent skills |
@@ -86,11 +86,9 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | [dzcmemory-web/bazi-ziwei-skills](https://github.com/dzcmemory-web/bazi-ziwei-skills) | Agent Skill | Yes (`mingpan` + `iztro`) | BaZi + Zi Wei Dou Shu | Cross-validates Four Pillars & Purple Star charts; generates ink-style HTML posters |
 | [xuemian168/bazi-skill](https://github.com/xuemian168/bazi-skill) | Agent Skill | Yes (Python True Solar Time) | BaZi, Zi Wei, compatibility, auspicious timing | Built for Codex and Claude Code with True Solar Time support |
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | Structured rules | Liuyao, Da Liu Ren, Qimen Dunjia | Covers classical Chinese tactical divination branches |
-| [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *(maintained by list author)* | Agent Skill | Yes (TypeScript BaZi & lunar scripts) | BaZi, bone-weight fortune, Chinese almanac | English/Chinese skill with deterministic chart helpers |
-| [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *(maintained by list author)* | Hosted MCP | Yes (San Yuan Qimen engine) | Qimen Dunjia | Free streamable HTTP MCP server for Qimen plates, no API key required |
-| [naive-one/true-solar-time-bazi-audit](https://github.com/naive-one/true-solar-time-bazi-audit) | Stdio MCP & CLI | Yes (Spencer 1971 EoT + IANA historical DST) | BaZi, Zi Wei Dou Shu | Zero-dependency MIT Node.js server auditing longitude, China 1986–1991 DST, and Shichen hour-branch flips |
-| [mazycc/smartbazi-mcp](https://github.com/mazycc/smartbazi-mcp) | MCP Server | Yes (TypeScript True Solar Time + IANA DST) | BaZi (Four Pillars of Destiny) | MIT-licensed deterministic local MCP for Four Pillars, Ten Gods, Da Yun, and compatibility; no API key required (companion web app offers free chart preview + optional paid readings) |
 | [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Skill + MCP + DSH Plugin + CLI | Yes (strict TypeScript + `iztro` + calibrated brightness & 64-hexagram matrix) | Zi Wei Dou Shu (3-layer natal × decadal × annual), Tianji Yangzhai 64 Hexagrams | MIT open-source; Lunar Jan 1 rollover, Early/Late Zi separation, China 1986–1991 DST warnings, zero-dep STDIO MCP & native DeepSeek Harness plugin |
+| [mazycc/smartbazi-mcp](https://github.com/mazycc/smartbazi-mcp) | MCP Server | Yes (TypeScript True Solar Time + IANA DST) | BaZi (Four Pillars of Destiny) | MIT-licensed deterministic local MCP for Four Pillars, Ten Gods, Da Yun, and compatibility; no API key required (companion web app offers free chart preview + optional paid readings) |
+| [naive-one/true-solar-time-bazi-audit](https://github.com/naive-one/true-solar-time-bazi-audit) | Stdio MCP & CLI | Yes (Spencer 1971 EoT + IANA historical DST) | BaZi, Zi Wei Dou Shu (True Solar Time audit) | Zero-dependency local Node.js True Solar Time audit tool checking longitude offset, China 1986–1991 DST, and Shichen hour-branch flips; no API key required (optional paid companion web reports) |
 
 ---
 
@@ -128,7 +126,7 @@ If you want ready-to-use web/mobile apps instead of developer skills, see indepe
 
 ## Contributing
 
-Pull requests are welcome! Submissions are **100% free and never require a backlink**. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for formatting rules and our deterministic-calculation checklist.
+Submit one project per PR. Listings are **free and never require a backlink**. Link to the public GitHub repository and keep pricing details in plain text. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for examples and the requirements for hosted tools.
 
 ## License
 
