@@ -47,9 +47,9 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [dzcmemory-web/bazi-ziwei-skills](https://github.com/dzcmemory-web/bazi-ziwei-skills) | Agent Skill | 有（`mingpan` + `iztro`） | 八字 + 紫微斗数 | 算法精准排盘并综合印证，支持生成水墨风 HTML 命盘海报 |
 | [xuemian168/bazi-skill](https://github.com/xuemian168/bazi-skill) | Agent Skill | 有（Python 真太阳时） | 八字、紫微、合盘、择吉 | 专为 Codex / Claude Code 打造的真太阳时排盘技能 |
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | 规则模板 | 六爻、大六壬、奇门遁甲 | 覆盖三式与六爻传统术数 |
-| [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *（维护者自研，透明披露）* | Agent Skill | 有（TypeScript 排盘与农历脚本） | 八字、称骨、老黄历 | 中英双语八字与传统历法 Agent Skill |
-| [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *（维护者自研，透明披露）* | 托管 MCP | 有（三元奇门排盘引擎） | 奇门遁甲 | 免费 Streamable HTTP 奇门排盘 MCP Server，免 API Key |
 | [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Skill + MCP + DSH 插件 + CLI | 有（严格 TypeScript + `iztro` +《全书》校订亮度与 64 卦矩阵） | 紫微斗数（本命 × 大限 × 流年三层叠宫）、《天纪》阳宅 64 卦 | MIT 开源；正月初一换年、早晚子分离、1986–1991 中国夏令时预警、零依赖 STDIO MCP 与原生 DeepSeek Harness 插件 |
+| [mazycc/smartbazi-mcp](https://github.com/mazycc/smartbazi-mcp) | MCP Server | 有（TypeScript 真太阳时 + IANA 历史夏令时） | 四柱八字 | MIT 开源本地确定性 MCP，支持四柱、十神、大运与合盘，免 API Key（配套网页端提供免费基础排盘及可选付费解读） |
+| [naive-one/true-solar-time-bazi-audit](https://github.com/naive-one/true-solar-time-bazi-audit) | Stdio MCP & CLI | 有（Spencer 1971 均时差 + IANA 历史夏令时） | 八字、紫微斗数（真太阳时校验） | 零依赖本地 Node.js 真太阳时审计工具，校验经度时差、1986–1991 中国夏令时与时辰跨界，免 API Key（配套网页端含可选付费报告） |
 
 ---
 
@@ -60,7 +60,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | 有（Swiss Ephemeris） | 印度占星（Kundali / Dasha / Panchang / Guna Milan） | 零 API Key，支持生成印地语/英语 PDF 实证报告 |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | 有（TypeScript 真实星历） | 本命盘、行运、合盘、日月食、逆行 | MIT 开源、免 Key、防大模型编造度数 |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | 有（本地高精度星历） | 本命盘、行运、合盘、月相 | 本地优先 TypeScript MCP，免注册 |
-| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + 托管 MCP | 有（VSOP87 和 Meeus） | 西洋本命盘与月相 | 出生时间不详时不显示宫位。[免费工具有调用频率限制，书面解读另收费](https://chartingstars.com/connector) |
+| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + 托管 MCP | 服务商披露（VSOP87 和 Meeus） | 西洋本命盘与月相 | 出生时间不详时不显示宫位；免费托管工具有频率限制，书面解读与运势订阅另收费（服务商披露） |
 | [Veda-Lumina/mcp-server](https://github.com/Veda-Lumina/mcp-server) | MCP Server | 有（恒星黄道计算） | 印度占星（Vimshottari Dasha / Panchanga） | 专注印占恒星黄道体系的 TypeScript MCP |
 | [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills) | Agent Skill | 结构化模板 | 十二星座运势 | Claude Code 日/周/月运势生成技能 |
 | [nutdnuy/astrology-skills](https://github.com/nutdnuy/astrology-skills) | Agent Skill | 模块化流程 | 西洋占星 | 轻量占星 Agent Skill 集合 |
@@ -91,4 +91,4 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 
 ## 欢迎提交 PR
 
-所有开源玄学 Skill、MCP Server 或确定性排盘工具均可**完全免费提交 PR 收录，绝不要求反链**。详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+每个 PR 请提交一个项目。收录**完全免费，无需反链**。条目只链接公开的 GitHub 仓库，收费和限额用纯文字说明。托管工具的收录要求和示例见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
