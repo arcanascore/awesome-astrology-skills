@@ -49,6 +49,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [Coaixy/xuanxue-skill](https://github.com/Coaixy/xuanxue-skill) | Agent Skill | 规则模板 | 六爻、大六壬、奇门遁甲 | 覆盖三式与六爻传统术数 |
 | [xlw-pro/chinese-astrology-skill](https://github.com/xlw-pro/chinese-astrology-skill) *（维护者自研，透明披露）* | Agent Skill | 有（TypeScript 排盘与农历脚本） | 八字、称骨、老黄历 | 中英双语八字与传统历法 Agent Skill |
 | [xlw-pro/qimenmind-mcp](https://github.com/xlw-pro/qimenmind-mcp) *（维护者自研，透明披露）* | 托管 MCP | 有（三元奇门排盘引擎） | 奇门遁甲 | 免费 Streamable HTTP 奇门排盘 MCP Server，免 API Key |
+| [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Skill + MCP + DSH 插件 + CLI | 有（严格 TypeScript + `iztro` +《全书》校订亮度与 64 卦矩阵） | 紫微斗数（本命 × 大限 × 流年三层叠宫）、《天纪》阳宅 64 卦 | MIT 开源；正月初一换年、早晚子分离、1986–1991 中国夏令时预警、零依赖 STDIO MCP 与原生 DeepSeek Harness 插件 |
 
 ---
 
@@ -59,6 +60,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | 有（Swiss Ephemeris） | 印度占星（Kundali / Dasha / Panchang / Guna Milan） | 零 API Key，支持生成印地语/英语 PDF 实证报告 |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | 有（TypeScript 真实星历） | 本命盘、行运、合盘、日月食、逆行 | MIT 开源、免 Key、防大模型编造度数 |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | 有（本地高精度星历） | 本命盘、行运、合盘、月相 | 本地优先 TypeScript MCP，免注册 |
+| [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + 托管 MCP | 有（VSOP87 和 Meeus） | 西洋本命盘与月相 | 出生时间不详时不显示宫位。[免费工具有调用频率限制，书面解读另收费](https://chartingstars.com/connector) |
 | [Veda-Lumina/mcp-server](https://github.com/Veda-Lumina/mcp-server) | MCP Server | 有（恒星黄道计算） | 印度占星（Vimshottari Dasha / Panchanga） | 专注印占恒星黄道体系的 TypeScript MCP |
 | [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills) | Agent Skill | 结构化模板 | 十二星座运势 | Claude Code 日/周/月运势生成技能 |
 | [nutdnuy/astrology-skills](https://github.com/nutdnuy/astrology-skills) | Agent Skill | 模块化流程 | 西洋占星 | 轻量占星 Agent Skill 集合 |
