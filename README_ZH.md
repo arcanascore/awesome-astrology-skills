@@ -50,6 +50,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Skill + MCP + DSH 插件 + CLI | 有（严格 TypeScript + `iztro` +《全书》校订亮度与 64 卦矩阵） | 紫微斗数（本命 × 大限 × 流年三层叠宫）、《天纪》阳宅 64 卦 | MIT 开源；正月初一换年、早晚子分离、1986–1991 中国夏令时预警、零依赖 STDIO MCP 与原生 DeepSeek Harness 插件 |
 | [mazycc/smartbazi-mcp](https://github.com/mazycc/smartbazi-mcp) | MCP Server | 有（TypeScript 真太阳时 + IANA 历史夏令时） | 四柱八字 | MIT 开源本地确定性 MCP，支持四柱、十神、大运与合盘，免 API Key（配套网页端提供免费基础排盘及可选付费解读） |
 | [naive-one/true-solar-time-bazi-audit](https://github.com/naive-one/true-solar-time-bazi-audit) | Stdio MCP & CLI | 有（Spencer 1971 均时差 + IANA 历史夏令时） | 八字、紫微斗数（真太阳时校验） | 零依赖本地 Node.js 真太阳时审计工具，校验经度时差、1986–1991 中国夏令时与时辰跨界，免 API Key（配套网页端含可选付费报告） |
+| [chancelu/yarrow-mcp](https://github.com/chancelu/yarrow-mcp) | Skill + 托管 MCP | 服务商披露（规则排盘引擎） | 六爻/易经、八字（130+ 城市真太阳时）、奇门、梅花、风水 | 含客户端配置、`SKILL.md` 与零依赖实测校验脚本；13 个免登录免费工具（120 次/分钟/IP），可选 OAuth 2.1 深度 AI 解读另收费 |
 
 ---
 
