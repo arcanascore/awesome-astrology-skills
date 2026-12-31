@@ -101,6 +101,7 @@ Building your own Skill or MCP Server? Pair your prompts with these battle-teste
 - [g-battaglia/kerykeion](https://github.com/g-battaglia/kerykeion) (Python) — Data-driven Western astrology library generating SVG natal/synastry/transit charts and structured JSON.
 - [VedAstro/VedAstro](https://github.com/VedAstro/VedAstro) (C#) — Open-source Vedic/Jyotish computation engine and API platform.
 - [Tarotoo-com/tarotoo-tarot-dataset](https://github.com/Tarotoo-com/tarotoo-tarot-dataset) (JSON / Python) — Complete 78-card Rider-Waite-Smith tarot meanings dataset.
+- [chancelu/iching-changing-lines](https://github.com/chancelu/iching-changing-lines) (JavaScript / TypeScript types) — Zero-dependency MIT deterministic I Ching & Liu Yao changing-lines (6/7/8/9) engine, 64 King Wen hexagrams, and CLI.
 
 ---
 
