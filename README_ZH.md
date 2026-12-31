@@ -86,6 +86,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 - [g-battaglia/kerykeion](https://github.com/g-battaglia/kerykeion)（Python）— 西洋占星数据计算与 SVG 星盘生成库。
 - [VedAstro/VedAstro](https://github.com/VedAstro/VedAstro)（C#）— 非营利开源印度占星计算与 API 平台。
 - [Tarotoo-com/tarotoo-tarot-dataset](https://github.com/Tarotoo-com/tarotoo-tarot-dataset)（JSON / Python）— 完整的 78 张韦特塔罗牌义开源数据集。
+- [chancelu/iching-changing-lines](https://github.com/chancelu/iching-changing-lines)（JavaScript / TypeScript 类型定义）— 零依赖 MIT 开源易经/六爻变爻（6/7/8/9）确定性计算引擎、六十四卦与 CLI 工具。
 
 ---
 
