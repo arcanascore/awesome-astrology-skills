@@ -59,6 +59,7 @@ npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder
 | 仓库 | 形态 | 确定性防幻觉引擎 | 覆盖体系 | 核心亮点 |
 | :--- | :--- | :--- | :--- | :--- |
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | 有（Swiss Ephemeris） | 印度占星（Kundali / Dasha / Panchang / Guna Milan） | 零 API Key，支持生成印地语/英语 PDF 实证报告 |
+| [blureshot/natalchat-mcp](https://github.com/blureshot/natalchat-mcp) | 托管 MCP + Stdio 桥接 | 服务商披露（Swiss Ephemeris） | 西洋本命盘、行运、合盘与月相 | MIT 开源零依赖 Node.js stdio 桥接与 Streamable HTTP；4 个免登录只读工具（60 次/分钟/IP），配套应用可选付费解读另收费（服务商披露） |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | 有（TypeScript 真实星历） | 本命盘、行运、合盘、日月食、逆行 | MIT 开源、免 Key、防大模型编造度数 |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | 有（本地高精度星历） | 本命盘、行运、合盘、月相 | 本地优先 TypeScript MCP，免注册 |
 | [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + 托管 MCP | 服务商披露（VSOP87 和 Meeus） | 西洋本命盘与月相 | 出生时间不详时不显示宫位；免费托管工具有频率限制，书面解读与运势订阅另收费（服务商披露） |
