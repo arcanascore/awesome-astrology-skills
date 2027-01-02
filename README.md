@@ -56,6 +56,7 @@ See [`skills/arcanascore-finder/SKILL.md`](skills/arcanascore-finder/SKILL.md) f
 | Repository | Type | Deterministic Engine | Traditions Covered | Highlights |
 | :--- | :--- | :--- | :--- | :--- |
 | [adityarya24/astro-skill](https://github.com/adityarya24/astro-skill) | Skill + MCP | Yes (Swiss Ephemeris) | Vedic / Jyotish (Kundali, Dasha, Panchang, Gochar, Guna Milan) | Factual Hindi/English PDF reports with zero API keys |
+| [blureshot/natalchat-mcp](https://github.com/blureshot/natalchat-mcp) | MCP Server | Provider-reported Swiss Ephemeris (hosted) | Western natal charts and transits | Read-only planetary positions, houses and Moon phases without an API key |
 | [igmizo/auseklis](https://github.com/igmizo/auseklis) | MCP Server | Yes (real TypeScript ephemeris) | Western natal, transits, synastry, eclipses, retrogrades | MIT-licensed, zero API keys, anti-hallucination design |
 | [davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp) | MCP Server | Yes (local precision ephemeris) | Western natal, transits, synastry, moon phases | Local-first TypeScript MCP with no account required |
 | [laqaer/charting-stars-claude-plugin](https://github.com/laqaer/charting-stars-claude-plugin) | Skills + Hosted MCP | Provider-reported (VSOP87 and Meeus) | Western natal charts and Moon phases | Omits houses when birth time is unknown; free rate-limited hosted tools with optional paid readings and horoscope subscription (provider-reported) |
